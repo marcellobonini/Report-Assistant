@@ -1,0 +1,18 @@
+{
+  "project": "AD",
+  "since": "2026-01-01",
+  "until": "2026-01-08",
+  "projects": [
+    {
+      "key": "AD-994",
+      "orderId": "ZL-001",
+      "revenue": 33300,
+      "audioTime": 17.75,
+      "animationTime": 67.25,
+      "customerServiceTime": 15.25,
+      "purchasesCost": 5748.21,
+      "electricityCost": 286.65
+    }
+  ],
+  "projectCount": 2
+}

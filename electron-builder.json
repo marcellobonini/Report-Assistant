@@ -1,0 +1,29 @@
+{
+  "appId": "pl.example.reportassistant",
+  "productName": "Report Assistant",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "dist-electron/**/*",
+    "out/**/*",
+    "agent/agent.mjs",
+    "agent/tools/**/*.mjs",
+    "package.json",
+    "lib/report-template.xlsx"
+  ],
+  "asar": true,
+  "mac": {
+    "target": ["dmg"],
+    "category": "public.app-category.productivity",
+    "identity": "-",
+    "hardenedRuntime": false
+  },
+  "win": {
+    "target": ["nsis"]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+}

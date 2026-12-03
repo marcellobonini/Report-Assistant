@@ -1,0 +1,78 @@
+{
+  "project": "AD",
+  "since": "2026-01-01",
+  "until": "2026-02-01",
+  "projects": [
+    {
+      "key": "AD-994",
+      "orderId": "ZL-001",
+      "revenue": 33300,
+      "audioTime": 21.75,
+      "animationTime": 74,
+      "customerServiceTime": 29.5,
+      "purchasesCost": 6547.04,
+      "electricityCost": 409.6
+    },
+    {
+      "key": "AD-1005",
+      "orderId": "ZL-002",
+      "revenue": 31400,
+      "audioTime": 21.5,
+      "animationTime": 49.75,
+      "customerServiceTime": 26.25,
+      "purchasesCost": 6885.3,
+      "electricityCost": 359.49
+    },
+    {
+      "key": "AD-1016",
+      "orderId": "ZL-003",
+      "revenue": 28600,
+      "audioTime": 32.75,
+      "animationTime": 57.75,
+      "customerServiceTime": 33.75,
+      "purchasesCost": 5467.2300000000005,
+      "electricityCost": 450.59000000000003
+    },
+    {
+      "key": "AD-1027",
+      "orderId": "ZL-004",
+      "revenue": 41100,
+      "audioTime": 28.5,
+      "animationTime": 84.5,
+      "customerServiceTime": 24.75,
+      "purchasesCost": 6169.18,
+      "electricityCost": 501.22
+    },
+    {
+      "key": "AD-1038",
+      "orderId": "ZL-005",
+      "revenue": 39700,
+      "audioTime": 31.5,
+      "animationTime": 76,
+      "customerServiceTime": 25.5,
+      "purchasesCost": 6538.320000000001,
+      "electricityCost": 440.53000000000003
+    },
+    {
+      "key": "AD-1049",
+      "orderId": "ZL-006",
+      "revenue": 32500,
+      "audioTime": 29,
+      "animationTime": 54.75,
+      "customerServiceTime": 26.25,
+      "purchasesCost": 7584.120000000001,
+      "electricityCost": 375.52
+    },
+    {
+      "key": "AD-1060",
+      "orderId": "ZL-007",
+      "revenue": 24400,
+      "audioTime": 26.75,
+      "animationTime": 73,
+      "customerServiceTime": 16.25,
+      "purchasesCost": 1218.8600000000001,
+      "electricityCost": 446.64000000000004
+    }
+  ],
+  "projectCount": 9
+}
