@@ -11,8 +11,16 @@ Models can earn up to 9 points, one point for:
 - presenting correct data matching test results based on dataset (one point for response, one for excel).
 
 Prompts used for evaluation:
->create an excel report on AD project for the (first week of 2026 / first quarter of 2026 / ...)
->report on AD project for the (first week of 2026 / first month of 2026 / ...)
+> - create an excel report on AD project for the (first week of 2026 / first quarter of 2026 / ...)
+> - report on AD project for the (first week of 2026 / first month of 2026 / ...)
+
+Date constraints were passed to all models as tool usage instruction.
+```javascript
+since: z.iso.date().nullish().describe("Inclusive date YYYY-MM-DD. Omit for all history."),
+until: z.iso.date().nullish().describe("Exclusive date YYYY-MM-DD. Omit for no upper bound."),
+```
+
+Evaluation was concluded on 16GB memory machine with newest version of LM Studio (as for 03.12.2026), maximum available model context or 128k token context with consistant temperature set to 0.
 
 ## Qwen3.5-4b Q4
 #### Passed criteria: 9/9
@@ -22,16 +30,7 @@ Model correctly passed three prepared test criteria with all of test data (91 pr
 ## Qwen3-1.7b Q4
 #### Passed criteria: 2/8
 
-Model correctly understood when to create an excel report and when to just output information for the user.
-
-#### Downsides
-- Model's maximum context window of 40960 tokens isn't sufficient to fit whole test data (91 projects during span of a year)
-- After creating excel report, model didn't return a message to the user, instead went into loop and created second report
-- Model returned wrong data as it didn't understand intruction about time boundaries adn requested data until 30.06.2026 instead of 01.07.2026. Until date is exclusive as stated in tool parameters description:
-```javascript
-since: z.iso.date().nullish().describe("Inclusive date YYYY-MM-DD. Omit for all history."),
-until: z.iso.date().nullish().describe("Exclusive date YYYY-MM-DD. Omit for no upper bound."),
-```
+Model correctly understood when to create an excel report and when to just output information for the user. Selected time frame was wrong and data accuracy wasn't sufficient.
 
 ## Qwen3.5-2b Q8
 #### Passed criteria 1.5/8
@@ -44,4 +43,4 @@ Model managed to provide user with requested data and successfully created a rep
 Model failed every test besides getting data out of jira but reported data was wrong and model's maximum context window did not fit whole dataset.
 
 # Conclusions
-The only model that successfully passed all tests is Qwen3.5-4b with 4 bit quantization. Rest of tested models failed in correctly selecting time frame which also reslted in wrong reported data.
+The only model that successfully passed all tests is Qwen3.5-4b with 4 bit quantization. Rest of tested models failed in correctly selecting time frame which also resulted in wrong reported data.

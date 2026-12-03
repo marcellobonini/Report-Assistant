@@ -10,7 +10,7 @@ To access data referenced during the study go to :
 
 ### Installation
 
-Go to [Releases](/releases). Find the newest release and download corresponding file for either MacOS or Windows.
+Go to [releases tab](https://github.com/marcellobonini/Report-Assistant/releases). Find the newest release and download corresponding file for either MacOS or Windows.
 
 Enable LM Studio's local server and load a model that supports tool calls and
 streaming. For an installed app, put `.env` in Electron's `userData` directory:
